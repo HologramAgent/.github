@@ -23,7 +23,7 @@ HologramAgent 是一个跑在自己机器上的常驻 Agent 内核（`homed`）�
 ```text
 客户端层   WebUI · waiter CLI · 桌面 GUI · 远程设备桥(WebSocket) · QQ / A2A / ACP
               ↓  通道 · 输入归属 · 远程会话
-插件层     25 个外部插件（独立进程，一插件一仓） + 12 个内置插件
+插件层     外部插件仓（独立进程，一插件一仓） + 12 个内置插件
               ↓  stdio RPC · 共享内存 · 事件环 · 9 个阶段钩子
 内核层     homed：19 个模块 / 9 层，编译期定序、同层并行启动
             Agent 类型与虚拟面 · 三层记忆与冷上下文 · 图记忆
@@ -54,10 +54,12 @@ HologramAgent 是一个跑在自己机器上的常驻 Agent 内核（`homed`）�
 
 | 分类 | 插件 |
 |---|---|
-| 协议与接入 | [a2a](https://github.com/HologramAgent/a2a) · [acp](https://github.com/HologramAgent/acp) · [mcp](https://github.com/HologramAgent/mcp) |
+| 协议与接入 | [a2a](https://github.com/HologramAgent/a2a) · [acp](https://github.com/HologramAgent/acp) · [mcp](https://github.com/HologramAgent/mcp) · [clawhubadapter*](https://github.com/JianFeeeee/clawhubadapter) |
 | 工具与设备 | [browser](https://github.com/HologramAgent/browser) · [files](https://github.com/HologramAgent/files) · [cmd](https://github.com/HologramAgent/cmd) · [localuse](https://github.com/HologramAgent/localuse) · [ocr](https://github.com/HologramAgent/ocr) · [deepsearch](https://github.com/HologramAgent/deepsearch) · [weather](https://github.com/HologramAgent/weather) · [music](https://github.com/HologramAgent/music) · [bili](https://github.com/HologramAgent/bili) · [bilibili](https://github.com/HologramAgent/bilibili) · [ai_image](https://github.com/HologramAgent/ai_image) · [editdoc](https://github.com/HologramAgent/editdoc) |
-| 效率与生活 | [memo](https://github.com/HologramAgent/memo) · [calendar](https://github.com/HologramAgent/calendar) · [vikunja](https://github.com/HologramAgent/vikunja) · [rss](https://github.com/HologramAgent/rss) · [vanblog](https://github.com/HologramAgent/vanblog) |
+| 效率与生活 | [memo](https://github.com/HologramAgent/memo) · [calendar](https://github.com/HologramAgent/calendar) · [vikunja](https://github.com/HologramAgent/vikunja) · [rss](https://github.com/HologramAgent/rss) · [vanblog](https://github.com/HologramAgent/vanblog) · [timer*](https://github.com/JianFeeeee/hologramagent-timer) |
 | 开发与运维 | [commondev](https://github.com/HologramAgent/commondev) · [plugindev](https://github.com/HologramAgent/plugindev) · [recoverydiag](https://github.com/HologramAgent/recoverydiag) · [sanitizer](https://github.com/HologramAgent/sanitizer) · [luademo](https://github.com/HologramAgent/luademo) |
+
+<sub>* `clawhubadapter` 与 `timer` 源码仓暂在个人账号下，待迁入组织后切换为组织链接（旧链接自动重定向）；`timer` 计划迁入并改名为 `HologramAgent/timer`。</sub>
 
 ## 从哪开始
 

@@ -23,7 +23,7 @@ What sets it apart from typical agent frameworks is context handling: instead of
 ```text
 Client layer    WebUI · waiter CLI · desktop GUI · remote device bridge (WebSocket) · QQ / A2A / ACP
                   ↓  channels · input ownership · remote sessions
-Plugin layer    25 external plugins (separate processes, one repo each) + 12 built-in plugins
+Plugin layer    external plugin repos (separate processes, one repo each) + 12 built-in plugins
                   ↓  stdio RPC · shared memory · event ring · 9 stage hooks
 Kernel layer    homed: 19 modules / 9 layers, ordered at build time, same-layer startup in parallel
                   agent types & virtual views · L1/L2/L3 memory · graph memory
@@ -54,10 +54,12 @@ Kernel layer    homed: 19 modules / 9 layers, ordered at build time, same-layer 
 
 | Category | Plugins |
 |---|---|
-| Protocols & access | [a2a](https://github.com/HologramAgent/a2a) · [acp](https://github.com/HologramAgent/acp) · [mcp](https://github.com/HologramAgent/mcp) |
+| Protocols & access | [a2a](https://github.com/HologramAgent/a2a) · [acp](https://github.com/HologramAgent/acp) · [mcp](https://github.com/HologramAgent/mcp) · [clawhubadapter*](https://github.com/JianFeeeee/clawhubadapter) |
 | Tools & devices | [browser](https://github.com/HologramAgent/browser) · [files](https://github.com/HologramAgent/files) · [cmd](https://github.com/HologramAgent/cmd) · [localuse](https://github.com/HologramAgent/localuse) · [ocr](https://github.com/HologramAgent/ocr) · [deepsearch](https://github.com/HologramAgent/deepsearch) · [weather](https://github.com/HologramAgent/weather) · [music](https://github.com/HologramAgent/music) · [bili](https://github.com/HologramAgent/bili) · [bilibili](https://github.com/HologramAgent/bilibili) · [ai_image](https://github.com/HologramAgent/ai_image) · [editdoc](https://github.com/HologramAgent/editdoc) |
-| Productivity & life | [memo](https://github.com/HologramAgent/memo) · [calendar](https://github.com/HologramAgent/calendar) · [vikunja](https://github.com/HologramAgent/vikunja) · [rss](https://github.com/HologramAgent/rss) · [vanblog](https://github.com/HologramAgent/vanblog) |
+| Productivity & life | [memo](https://github.com/HologramAgent/memo) · [calendar](https://github.com/HologramAgent/calendar) · [vikunja](https://github.com/HologramAgent/vikunja) · [rss](https://github.com/HologramAgent/rss) · [vanblog](https://github.com/HologramAgent/vanblog) · [timer*](https://github.com/JianFeeeee/hologramagent-timer) |
 | Dev & ops | [commondev](https://github.com/HologramAgent/commondev) · [plugindev](https://github.com/HologramAgent/plugindev) · [recoverydiag](https://github.com/HologramAgent/recoverydiag) · [sanitizer](https://github.com/HologramAgent/sanitizer) · [luademo](https://github.com/HologramAgent/luademo) |
+
+<sub>* `clawhubadapter` and `timer` source repos are still under the personal account and will move to the organization (old URLs redirect); `timer` will be renamed to `HologramAgent/timer`.</sub>
 
 ## Where to start
 
